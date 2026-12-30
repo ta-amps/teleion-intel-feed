@@ -26,6 +26,8 @@ Every external pricing/limit entry in `graph/items.jsonl` is verified against ra
 - **Headless CMS, Docs Portals, QA, i18n, Low-Code & API Tooling (`20` entries)**: Sanity, Storyblok, DatoCMS, Prismic, Strapi Cloud, Mintlify, GitBook, Archbee, QA Wolf, Appsmith, Zuplo, Ghost Inspector, Crowdin, Tolgee, Retool, Framer, Softr, Postman, Stoplight, Kong Konnect.
 - **Incident Management, Status Pages, Zero-Trust/VPN, Email & AppSec (`20` entries)**: Rootly, PagerTree, SIGNL4, Atlassian Statuspage, Status.io, Hund, Hyperping, Pulsetic, Twingate, NetBird, ZeroTier, NordLayer, GoodAccess, Proton for Business, Fastmail, Forward Email, Postmark, Mailtrap, Semgrep, SonarQube Cloud.
 - **BI/Notebooks, Data Orchestration, Vector DBs, Cloud SQL & Messaging (`20` entries)**: Hex, Deepnote, Metabase, Preset, Cube, Rill Cloud, dbt Platform, Dagster+, Astronomer Astro, Temporal Cloud, Inngest, Hatchet, Zilliz Cloud, Vespa Cloud, PlanetScale, TiDB Cloud Dedicated, Tiger Data (Timescale), Aiven for PostgreSQL, Hookdeck, Ably.
+- **Error Tracking/APM/Logs, CI/CD, Code Quality, Auth & Search/CDP (`20` entries)**: AppSignal, Coralogix, Dash0, Honeybadger, GlitchTip, Scout APM, CircleCI, Buddy CI/CD, WarpBuild, Namespace, BuildJet, CodeRabbit, DeepSource, Logto, SuperTokens, PropelAuth, Stytch, Bonsai, RudderStack, Hevo Data.
+- **Live Chat/Helpdesk, Push/Realtime, ATS/Recruiting, UX Analytics & Video/CDN (`20` entries)**: LiveAgent, LiveChat (Text), Deskpro Cloud, Chatwoot, Knock, Courier, OneSignal, Pusher Channels, Stream Chat, Breezy HR, Manatal, CoderPad, TestGorilla, LogRocket, Lucky Orange, Umami Cloud, SproutVideo, Wistia, Dacast, ImageKit.
 
 ## Run Local Validation & Tests
 
