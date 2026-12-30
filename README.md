@@ -24,6 +24,8 @@ Every external pricing/limit entry in `graph/items.jsonl` is verified against ra
 - **Cross-Repo Benchmark Synthesis (`3` entries)**: Apple Metal Iris 6000 matrix, Python 3.9+ stdlib infra matrix, Offline 3D/media/archival verification matrix.
 - **Cloud/PaaS, Edge/DNS, Object Storage, CI/CD & Observability (`20` entries)**: Netlify, Railway, Northflank, Codemagic, Heroku, Deno Deploy, KeyCDN, DNSimple, Storj, IDrive e2, Cronitor, Depot, Blacksmith, Semaphore CI, RunsOn, SigNoz, New Relic, Oh Dear, Healthchecks.io, Logz.io.
 - **Headless CMS, Docs Portals, QA, i18n, Low-Code & API Tooling (`20` entries)**: Sanity, Storyblok, DatoCMS, Prismic, Strapi Cloud, Mintlify, GitBook, Archbee, QA Wolf, Appsmith, Zuplo, Ghost Inspector, Crowdin, Tolgee, Retool, Framer, Softr, Postman, Stoplight, Kong Konnect.
+- **Incident Management, Status Pages, Zero-Trust/VPN, Email & AppSec (`20` entries)**: Rootly, PagerTree, SIGNL4, Atlassian Statuspage, Status.io, Hund, Hyperping, Pulsetic, Twingate, NetBird, ZeroTier, NordLayer, GoodAccess, Proton for Business, Fastmail, Forward Email, Postmark, Mailtrap, Semgrep, SonarQube Cloud.
+- **BI/Notebooks, Data Orchestration, Vector DBs, Cloud SQL & Messaging (`20` entries)**: Hex, Deepnote, Metabase, Preset, Cube, Rill Cloud, dbt Platform, Dagster+, Astronomer Astro, Temporal Cloud, Inngest, Hatchet, Zilliz Cloud, Vespa Cloud, PlanetScale, TiDB Cloud Dedicated, Tiger Data (Timescale), Aiven for PostgreSQL, Hookdeck, Ably.
 
 ## Run Local Validation & Tests
 
